@@ -27,6 +27,10 @@
             # Media and documents
             ffmpeg
             _7zz
+            p7zip
+            libnotify
+            unzip
+            wget
             poppler-utils
             resvg
             imagemagick

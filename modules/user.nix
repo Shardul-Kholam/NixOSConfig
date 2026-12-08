@@ -47,6 +47,7 @@
             home.username = "shard";
             home.homeDirectory = "/home/shard";
             home.stateVersion = "26.11";
+            home.sessionPath = [ "$HOME/.local/bin" ];
 
             programs.home-manager.enable = true;
 

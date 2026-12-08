@@ -27,6 +27,12 @@
 
             boot.loader.efi.canTouchEfiVariables = true;
 
+            # AppImage support
+            programs.appimage = {
+                enable = true;
+                binfmt = true;
+            };
+
             # Networking
             networking.hostName = "nixos";
 
