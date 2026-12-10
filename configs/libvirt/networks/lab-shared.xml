@@ -1,0 +1,4 @@
+<network>
+    <name>lab-shared</name>
+    <bridge name="virbr-shr0"/>
+</network>

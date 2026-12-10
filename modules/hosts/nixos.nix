@@ -15,6 +15,7 @@
                 config.flake.modules.nixos.system
                 config.flake.modules.nixos.desktop
                 config.flake.modules.nixos.controls
+                config.flake.modules.nixos.virtualization
 
                 {
                     home-manager.useGlobalPkgs = true;
@@ -27,6 +28,7 @@
                             config.flake.modules.homeManager.user
                             config.flake.modules.homeManager.desktop
                             config.flake.modules.homeManager.controls
+                            config.flake.modules.homeManager.appearance
                             config.flake.modules.homeManager.development
                         ];
                     };

@@ -71,5 +71,8 @@
         xdg.configFile."hypr".source =
             config.lib.file.mkOutOfStoreSymlink
                 "${config.home.homeDirectory}/nixos/configs/hypr";
+        xdg.configFile."waybar".source =
+            config.lib.file.mkOutOfStoreSymlink
+                "${config.home.homeDirectory}/nixos/configs/waybar";
     };
 }

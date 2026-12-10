@@ -11,8 +11,8 @@ hl.config({
         border_size = 0,
 
         col = {
-            active_border   = { colors = {"rgba(ffffffee)"} },
-            inactive_border = "rgba(595959aa)",
+            active_border   = { colors = {"rgba(00000000)"} },
+            inactive_border = "rgba(00000000)",
         },
 
         -- Set to true to enable resizing windows by clicking and dragging on borders and gaps
@@ -25,12 +25,12 @@ hl.config({
     },
 
     decoration = {
-        rounding       = 10,
+        rounding       = 5,
         rounding_power = 2,
 
         -- Change transparency of focused and unfocused windows
-        active_opacity   = 0.95,
-        inactive_opacity = 0.85,
+        active_opacity   = 0.9,
+        inactive_opacity = 0.8,
 
         shadow = {
             enabled      = true,

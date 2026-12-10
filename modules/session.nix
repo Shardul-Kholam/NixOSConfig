@@ -2,6 +2,11 @@
     # NixOS: PAM authentication for Hyprlock
     flake.modules.nixos.session = { ... }: {
         security.pam.services.hyprlock = { };
+        services.logind.settings.Login = {
+            HandleLidSwitch = "suspend";
+            HandleLidSwitchExternalPower = "suspend";
+            HandleLidSwitchDocked = "ignore";
+        };
     };
 
     # Home Manager: session utilities
