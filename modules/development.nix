@@ -1,9 +1,10 @@
 {
-    flake.modules.homeManager.development = { pkgs, ... }: {
+    flake.modules.homeManager.development = { config, pkgs, ... }: {
 
         home.packages = with pkgs; [
             # Editor
             emacs
+            neovim
 
             # Browsers
             firefox
@@ -35,5 +36,9 @@
             resvg
             imagemagick
         ];
+
+        xdg.configFile."nvim".source =
+            config.lib.file.mkOutOfStoreSymlink
+                "${config.home.homeDirectory}/nixos/configs/nvim";
     };
 }

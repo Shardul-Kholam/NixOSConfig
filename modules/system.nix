@@ -121,7 +121,7 @@
 
             # Environment variables
             environment.sessionVariables.NIXOS_OZONE_WL = "1";
-            environment.variables.EDITOR = "emacs";
+            environment.variables.EDITOR = "nvim";
 
             # System packages
             environment.systemPackages = with pkgs; [
