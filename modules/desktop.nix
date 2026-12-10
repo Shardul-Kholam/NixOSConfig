@@ -11,6 +11,7 @@
 
         # Login manager
         services.greetd = {
+            useTextGreeter = true;
             enable = true;
 
             settings = {
